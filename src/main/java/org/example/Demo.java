@@ -7,7 +7,7 @@ import org.example.concreteSubject.Player;
 
 public class Demo {
     public static void main(String[] args) {
-        Player player = new Player();
+        Player player = new Player("Mansur", 12);
 
         HealthBar healthbar = new HealthBar();
         Enemy enemy = new Enemy();
